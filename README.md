@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Yashwant Mane 👋
 
-<!--
-**yashwantmane2004/yashwantmane2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering Student (4th Year IT)
 
-Here are some ideas to get you started:
+📊 Aspiring Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently Learning:
+- SQL
+- Python
+- Power BI
+- Excel
+
+🚀 Goal:
+Become a Data Analyst and build real-world projects.
+
+## Skills
+- SQL
+- Python
+- PostgreSQL
+- Excel
+- Power BI
+- HTML
+- CSS
+- JavaScript
+- React
+
+## Current Focus
+📈 Data Analytics Roadmap (2026)
+
+## Connect With Me
+📧 yashwantmane2004@gmail.com
